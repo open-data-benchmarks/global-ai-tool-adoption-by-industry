@@ -1,0 +1,50 @@
+{
+  "repo": "global-ai-tool-adoption-by-industry",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "ai_adoption_dataset.parquet",
+      "rows": 145000,
+      "bytes": 16870339,
+      "columns": [
+        {
+          "column": "country",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "industry",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "ai_tool",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "adoption_rate",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "daily_active_users",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "year",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "user_feedback",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "age_group",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "company_size",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
